@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="./style_guide/css/fonts.css" />
     <link rel="stylesheet" href="./style_guide/css/guide.css" />
     <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/landing.css" />
   </head>
   <body>
     <div class="flexbox header" id="portfolio-header">
@@ -16,21 +17,105 @@
       <nav class="header-nav" id="portfolio-nav">
         <ul class="flexbox nav-list">
           <li class="nav-link">
-            <a href="#text-styling">About Me</a>
+            <a href="#landing">About Me</a>
           </li>
           <li class="nav-link">
-            <a href="#interactive-elements">Projects</a>
+            <a href="#projects">Projects</a>
           </li>
 
           <li class="nav-link">
-            <a href="#combined-elements">Contact</a>
+            <a href="#contact">Contact</a>
           </li>
         </ul>
       </nav>
     </div>
 
-    <div class="main-content" id="portfolio-content">
-      <section class="flexbox portfolio-section" id="landing"></section>
+    <div class="flexbox main-content" id="portfolio-content">
+      <section class="flexbox portfolio-section" id="landing">
+        <div class="flexbox toggle-container" id="toggle-intro">
+          <div id="opening-img">
+            <h1 class="section-title">Welcome to my little world.</h1>
+            <img
+              src="/assets/kacebykace.png"
+              alt="'Kace by Kace', drawn by myself, portraying myself, for myself."
+            />
+            <p>Let me introduce myself!<br />(Click My Self-Portrait)</p>
+          </div>
+
+          <div class="flexbox toggle-text" id="bio-text">
+            <h1 class="section-title" id="greeting">Hey there, I'm KC!</h1>
+            <h2 class="subtitle">Interactive Media & Game Development</h2>
+            <ul class="flexbox body-text bio-tag-list">
+              <li class="bio-tag">Programmer</li>
+              <li class="bio-divider">|</li>
+              <li class="bio-tag">Storyteller</li>
+              <li class="bio-divider">|</li>
+              <li class="bio-tag">Designer</li>
+            </ul>
+
+            <p class="body-text" id="bio-body-1">
+              I'm am a 4th year student at Simon Fraser University, completing
+              my BSc in Interactive Arts & Technology (SIAT) under the following
+              concentrations:
+            </p>
+
+            <ul class="body-text bio-body-list">
+              <li>AI & Data Science for Human-Centred Systems</li>
+              <li>Design & Development for Web & Mobile</li>
+              <li>Extended Reality & Game Design</li>
+            </ul>
+
+            <p class="body-text" id="bio-body-2">
+              My time at SFU has allowed me to work on projects ranging from
+              mobile apps, to AI systems, and both video and tabletop games.
+              <br />
+              I am driven by the goal of bridging the gap between artistic and
+              technical aspects, and have acquired a diverse skillset to bring
+              those creative visions to life!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <section class="flexbox portfolio-section" id="projects">
+        <h1 class="section-title">My Work</h1>
+
+        <div class="flexbox card-container" id="projects-container">
+          <div class="project-card" id="sonder-over-yonder">
+            <a href="/pages/soy.html" class="project-link">
+              <img
+                class="card-thumbnail"
+                src="/assets/soy-trailer-thumbnail.jpg"
+                alt=""
+              />
+            </a>
+          </div>
+
+          <div class="project-card" id="mirror-mirror">
+            <a href="/pages/soy.html" class="project-link">
+              <img
+                class="card-thumbnail"
+                src="/assets/mirrormirror_title.png"
+                alt=""
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <section class="flexbox portfolio-section" id="contact">
+        <h1 class="section-title">Let's Get Connected!</h1>
+      </section>
     </div>
+
+    <footer class="flexbox footer">
+      © 2026 KC Fedellaga. All rights reserved.
+    </footer>
+
+    <script src="/js/main.js"></script>
   </body>
 </html>

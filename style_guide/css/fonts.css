@@ -12,6 +12,28 @@
 }
 
 @font-face {
+  font-family: "Rosehot";
+  src: url("./fonts/Rosehot.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.guide-heading {
+  font-family: "Rosehot", serif;
+  font-weight: 600;
+}
+
+.element-title {
+  font-family: "Rosehot", serif;
+  font-weight: 400;
+}
+
+.section-title {
+  font-family: "Rosehot", serif;
+  font-weight: 400;
+}
+
+@font-face {
   font-family: "PREVALENT SANS PRO - Bold";
   src: url("./fonts/PREVALENTSANSPRO-Bold.ttf") format("truetype");
   font-weight: normal;
@@ -38,23 +60,6 @@
 }
 
 @font-face {
-  font-family: "Rosehot";
-  src: url("./fonts/Rosehot.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-}
-
-.guide-heading {
-  font-family: "Rosehot", serif;
-  font-weight: 600;
-}
-
-.element-title {
-  font-family: "Rosehot", serif;
-  font-weight: 400;
-}
-
-@font-face {
   font-family: "PREVALENT SANS PRO - Regular";
   src: url("./fonts/PREVALENTSANSPRO-Regular.ttf") format("truetype");
   font-weight: normal;
@@ -72,6 +77,11 @@
 }
 
 .body-text {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 200;
+}
+
+#opening-img {
   font-family: "PREVALENT SANS PRO - Regular", serif;
   font-weight: 200;
 }

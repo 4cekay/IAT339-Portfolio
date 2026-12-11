@@ -1,0 +1,123 @@
+.portfolio-section {
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-title {
+  padding: 2rem;
+  padding-top: 0;
+
+  font-size: 3rem;
+  color: azure;
+}
+
+#greeting {
+  padding-bottom: 0;
+}
+
+.toggle-container {
+  flex-direction: column;
+
+  min-width: 15rem;
+  min-height: 15rem;
+
+  cursor: pointer;
+
+  /* border: 1px solid #ccc; */
+
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  transition: opacity 0.2s ease-in-out;
+}
+
+.toggle-container:hover,
+.toggle-container:focus {
+  opacity: 0.65;
+}
+
+#opening-img {
+  color: azure;
+  text-align: center;
+}
+
+.toggle-container img {
+  width: 25rem;
+  height: 25rem;
+
+  border: 2px solid var(--main-theme);
+  border-radius: 13rem;
+
+  object-fit: cover;
+}
+
+#opening-img p {
+  padding: 2rem;
+}
+
+.toggle-text {
+  display: none;
+
+  flex-direction: column;
+  gap: 2rem;
+
+  text-align: center;
+  color: azure;
+}
+
+#bio-body-1 {
+  align-self: center;
+
+  max-width: 75%;
+}
+
+#bio-body-2 {
+  align-self: center;
+
+  max-width: 70%;
+}
+
+.bio-tag-list {
+  flex-direction: row;
+  gap: 1rem;
+
+  list-style: none;
+}
+
+.bio-body-list {
+  align-self: center;
+  text-align: left;
+}
+
+/* PORTFOLIO SECTION */
+#projects-container {
+  justify-content: space-evenly;
+
+  width: 100%;
+  height: 100%;
+}
+
+.project-card {
+  min-height: 15rem;
+
+  width: 45%;
+  height: 30rem;
+
+  background-color: rgb(209, 209, 209);
+}
+
+.card-thumbnail {
+  width: 100%;
+  height: 100%;
+}
+
+/* JS STATE CLASSES (for toggle display) */
+.toggle-container.show-text #opening-img {
+  display: none;
+}
+
+.toggle-container.show-text .toggle-text {
+  display: flex;
+}
