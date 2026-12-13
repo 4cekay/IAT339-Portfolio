@@ -6,9 +6,12 @@
   --bright-theme: #8f004a;
   --bright-theme-light: #8e476c;
 
+  --dark-theme: #490629;
+
   --bg-dark: #06070e;
 
   --text-white: whitesmoke;
+  --text-dark: #15000b;
   --text-light: rgb(219, 204, 204);
   --text-theme: #bb0061;
   --text-theme-light: #ffd0e8;

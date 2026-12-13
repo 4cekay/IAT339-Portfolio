@@ -11,6 +11,11 @@
   font-style: normal;
 }
 
+.contact-divider {
+  font-family: "NCL Gasdrifo", serif;
+  font-style: normal;
+}
+
 @font-face {
   font-family: "Rosehot";
   src: url("./fonts/Rosehot.ttf") format("truetype");
@@ -36,6 +41,16 @@
 .project-title {
   font-family: "Rosehot", serif;
   font-weight: 400;
+}
+
+.contact-container h2 {
+  font-family: "Rosehot", serif;
+  font-weight: 600;
+}
+
+.list-label {
+  font-family: "Rosehot", serif;
+  font-weight: 500;
 }
 
 @font-face {
@@ -66,6 +81,14 @@
 
 .element-subheading {
   font-family: "PREVALENT SANS PRO - Medium", serif;
+}
+
+.button-text {
+  font-family: "PREVALENT SANS PRO - Medium", sans-serif;
+}
+
+.contact-list li {
+  font-family: "PREVALENT SANS PRO - Medium", sans-serif;
 }
 
 @font-face {

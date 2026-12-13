@@ -137,6 +137,56 @@
   margin: 0.5rem 0 0.5rem 0;
 }
 
+.professional-icons a {
+  display: inline-flex;
+  flex-direction: column;
+
+  font-size: 1rem;
+  text-align: center;
+
+  text-decoration: none;
+
+  .button-text {
+    color: var(--text-theme-light);
+
+    opacity: 0;
+    transition: opacity 0.15s ease-in;
+  }
+}
+.professional-icons i {
+  display: inline-flex;
+
+  padding: 1rem;
+  margin: 1.5rem 0.6rem 0.7rem;
+
+  background: radial-gradient(var(--text-theme) 15%, var(--main-translucent));
+  border: 2px solid var(--main-theme);
+  border-radius: 35%;
+  color: var(--main-color);
+
+  transition: 0.3s ease-in-out;
+}
+.professional-icons svg {
+  width: 2rem;
+  height: 2rem;
+
+  object-fit: cover;
+  padding: 0.05em;
+}
+.professional-icons a:hover {
+  i {
+    transform: scale(1.1) translateY(-3px);
+
+    box-shadow: 0 0 15px var(--main-color);
+  }
+  .button-text {
+    text-decoration: none;
+
+    opacity: 1;
+    transition: 0.3 ease-in-out;
+  }
+}
+
 /* PORTFOLIO SECTION */
 #projects-container {
   justify-content: space-evenly;
@@ -346,6 +396,181 @@
 .project-link:focus {
   text-decoration: underline;
   color: var(--text-theme);
+}
+
+/* CONTACT SECTION */
+.contact-container {
+  flex-direction: row;
+  align-content: center;
+  justify-content: space-evenly;
+
+  width: 100%;
+
+  color: var(--text-light);
+
+  h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+
+    text-decoration: underline;
+  }
+}
+
+.contact-content {
+  align-items: center;
+
+  width: 100%;
+}
+
+.contact-divider {
+  flex: 0.5;
+  align-self: center;
+  justify-self: center;
+
+  text-align: center;
+
+  font-size: 2.5rem;
+
+  /* margin: 0 10rem 0 10rem; */
+}
+
+#contact-links {
+  flex: 1.35;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#contact-links p {
+  max-width: fit-content;
+
+  text-align: center;
+}
+
+.contact-list {
+  max-width: fit-content;
+
+  list-style: none;
+}
+.contact-list li {
+  display: flex;
+
+  font-size: 0;
+
+  margin: 1rem 0 3.5rem 0;
+  color: var(--main-color);
+}
+.contact-list li .list-label {
+  padding: 0 1rem 0.3rem 0;
+  margin-right: 1.1rem;
+
+  font-size: 1.2rem;
+  font-weight: bolder;
+  color: var(--text-theme);
+
+  height: fit-content;
+
+  border-bottom: 0.15rem double var(--main-theme);
+}
+.contact-list li a {
+  font-size: 1.15rem;
+
+  padding: 1rem 1.5rem 1rem 1.5rem;
+
+  background: radial-gradient(var(--text-theme) 15%, var(--main-translucent));
+  border: 2px solid var(--main-theme);
+  border-radius: 3.5rem;
+  border-top-left-radius: 0;
+
+  color: var(--text-dark);
+
+  transition: color 0.1s ease-in-out;
+}
+.contact-list li a:hover,
+.contact-list li a:focus {
+  color: var(--text-theme-light);
+}
+
+.contact-form-container {
+  flex: 1.5;
+  flex-direction: column;
+  align-content: center;
+
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+  width: 100%;
+}
+
+#message-form {
+  color: var(--text-light);
+
+  padding: 0 7rem 0 7rem;
+}
+
+.form-section {
+  padding: 1rem 0 1rem 0;
+}
+
+.form-section label {
+  display: block;
+  margin-bottom: 0.5rem;
+
+  width: fit-content;
+
+  padding-right: 1.5rem;
+
+  color: var(--text-theme);
+  font-size: 1.2rem;
+  font-weight: bolder;
+
+  border-bottom: 0.15rem double var(--main-theme);
+}
+
+.form-section input,
+.form-section textarea {
+  width: 100%;
+  padding: 0.8rem;
+
+  border: 1px solid #ddd;
+  border-radius: 4px;
+
+  color: var(--text-light);
+  background: radial-gradient(var(--text-theme) 15%, var(--main-translucent));
+  border: 2px solid var(--main-theme);
+  border-radius: 3.5rem;
+  border-top-left-radius: 0;
+
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+.form-section textarea {
+  resize: vertical;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.875rem;
+  display: none; /* Hidden by default */
+}
+
+.submit-button {
+  margin-top: 1rem;
+
+  background-color: var(--dark-theme);
+
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+  background-color: var(--bright-theme-light);
 }
 
 /* JS STATE CLASSES (for toggle/hover layer reveals) */
