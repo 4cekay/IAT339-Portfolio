@@ -3,11 +3,14 @@
   --main-translucent: #96075194;
   --main-lighter-translucent: #b83a7b45;
 
-  --bg-dark: #0a0d17;
+  --bright-theme: #8f004a;
+  --bright-theme-light: #8e476c;
+
+  --bg-dark: #06070e;
 
   --text-white: whitesmoke;
   --text-light: rgb(219, 204, 204);
-  --text-theme: #f3007e;
+  --text-theme: #bb0061;
   --text-theme-light: #ffd0e8;
 }
 

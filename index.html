@@ -33,16 +33,16 @@
     <div class="flexbox main-content" id="portfolio-content">
       <section class="flexbox portfolio-section" id="landing">
         <div class="flexbox toggle-container" id="toggle-intro">
-          <div id="opening-img">
+          <div class="flexbox toggle-layer" id="opening-img">
             <h1 class="section-title">Welcome to my little world.</h1>
             <img
-              src="/assets/kacebykace.png"
+              src="/assets/kacebykace.webp"
               alt="'Kace by Kace', drawn by myself, portraying myself, for myself."
             />
             <p>Let me introduce myself!<br />(Click My Self-Portrait)</p>
           </div>
 
-          <div class="flexbox toggle-text" id="bio-text">
+          <div class="flexbox toggle-layer" id="bio-text">
             <h1 class="section-title" id="greeting">Hey there, I'm KC!</h1>
             <h2 class="subtitle">Interactive Media & Game Development</h2>
             <ul class="flexbox body-text bio-tag-list">
@@ -67,9 +67,8 @@
 
             <p class="body-text" id="bio-body-2">
               My time at SFU has allowed me to work on projects ranging from
-              mobile apps, to AI systems, and both video and tabletop games.
-              <br />
-              I am driven by the goal of bridging the gap between artistic and
+              mobile apps, to AI systems, and both video and tabletop games. I
+              am driven by the goal of bridging the gap between artistic and
               technical aspects, and have acquired a diverse skillset to bring
               those creative visions to life!
             </p>
@@ -83,24 +82,98 @@
         <h1 class="section-title">My Work</h1>
 
         <div class="flexbox card-container" id="projects-container">
-          <div class="project-card" id="sonder-over-yonder">
-            <a href="/pages/soy.html" class="project-link">
+          <div class="project-container" id="pokescope">
+            <div class="flexbox project-card">
+              <h2 class="project-title">PokéScope</h2>
               <img
                 class="card-thumbnail"
-                src="/assets/soy-trailer-thumbnail.jpg"
+                src="/assets/pokescope-homepage-screenshot.webp"
                 alt=""
               />
-            </a>
+              <div class="card-overlay">
+                <div class="overlay-contents">
+                  <img src="/assets/card-bg.webp" alt="card bg texture" />
+
+                  <div id="pokescope-details">
+                    <div class="title-row">
+                      <h2 class="project-title">PokéScope</h2>
+                      <p class="project-course">Intro to Visual Analytics</p>
+                    </div>
+
+                    <div class="subtitle-row">
+                      <p class="project-subtitle">Interactive Website</p>
+                      <p class="project-subtitle">Spring 2026</p>
+                    </div>
+
+                    <ul class="project-tags">
+                      <li class="tag area">Front-End Development</li>
+                      <li class="tag role">Programmer</li>
+                      <li class="tag role">Web Designer</li>
+                      <li class="tag role">UX Designer</li>
+                    </ul>
+                    <p class="body-text project-desc">
+                      An exploration of the Pokémon franchise through its main
+                      series games, playerbase, and overall growth and longevity
+                      over the past three decades. Targeting both dedicated fans
+                      and general gamers, this website lays out distributions of
+                      starter Pokémon, types, releases by region, popularity,
+                      and more through interactive visuals!
+                    </p>
+                  </div>
+                  <a href="/pages/pokescope.html" class="body-text project-link"
+                    >Visit >>></a
+                  >
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div class="project-card" id="mirror-mirror">
-            <a href="/pages/soy.html" class="project-link">
+          <div class="project-container" id="mirror-mirror">
+            <div class="flexbox project-card">
+              <h2 class="project-title">Mirror Mirror</h2>
               <img
                 class="card-thumbnail"
-                src="/assets/mirrormirror_title.png"
+                src="/assets/mirrormirror_title.webp"
                 alt=""
               />
-            </a>
+              <div class="card-overlay">
+                <div class="overlay-contents">
+                  <img src="/assets/card-bg.webp" alt="card bg texture" />
+
+                  <div id="mirror-details">
+                    <div class="title-row">
+                      <h2 class="project-title">Mirror Mirror</h2>
+                      <p class="project-course">Narrative & New Media</p>
+                    </div>
+
+                    <div class="subtitle-row">
+                      <p class="project-subtitle">Visual Novel</p>
+                      <p class="project-subtitle">Fall 2026</p>
+                    </div>
+
+                    <ul class="project-tags">
+                      <li class="tag area">Digital Game Development</li>
+                      <li class="tag role">Project Manager</li>
+                      <li class="tag role">Programmer</li>
+                      <li class="tag role">Narrative Designer & Writer</li>
+                    </ul>
+                    <p class="body-text project-desc">
+                      A visual novel game built and developed on the Ren'Py
+                      engine. Experience the story of a gloomy, insecure young
+                      adult stuck in an endless cycle of grief and growing pains
+                      as she finds herself presented with a chance to escape to
+                      a bizarre new world full of familiar faces. In a branching
+                      narrative featuring 4 distinct endings, follow along to
+                      determine the heroine's interactions and ultimately, the
+                      fate of her reality.
+                    </p>
+                  </div>
+                  <a href="/pages/pokescope.html" class="body-text project-link"
+                    >Visit >>></a
+                  >
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

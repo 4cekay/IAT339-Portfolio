@@ -33,6 +33,11 @@
   font-weight: 400;
 }
 
+.project-title {
+  font-family: "Rosehot", serif;
+  font-weight: 400;
+}
+
 @font-face {
   font-family: "PREVALENT SANS PRO - Bold";
   src: url("./fonts/PREVALENTSANSPRO-Bold.ttf") format("truetype");
@@ -45,6 +50,10 @@
 }
 
 .subheading {
+  font-family: "PREVALENT SANS PRO - Bold", serif;
+}
+
+.project-subtitle {
   font-family: "PREVALENT SANS PRO - Bold", serif;
 }
 
@@ -84,4 +93,14 @@
 #opening-img {
   font-family: "PREVALENT SANS PRO - Regular", serif;
   font-weight: 200;
+}
+
+.project-course {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 300;
+}
+
+.project-tags {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
 }
