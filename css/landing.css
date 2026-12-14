@@ -217,13 +217,7 @@
   height: 80%;
 
   background: #b5b5b5;
-  background: linear-gradient(
-    180deg,
-    #ff70ba92 0%,
-    #e7288b70 20%,
-    #ab1b657f 37%,
-    #680a3b8b 100%
-  );
+  background: radial-gradient(var(--text-theme) 15%, var(--main-translucent));
 
   border: 2px ridge var(--text-theme-light);
   border-radius: 1.5rem;

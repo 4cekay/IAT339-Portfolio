@@ -16,6 +16,11 @@
   font-style: normal;
 }
 
+.project-link {
+  font-family: "NCL Gasdrifo", sans-serif;
+  font-style: normal;
+}
+
 @font-face {
   font-family: "Rosehot";
   src: url("./fonts/Rosehot.ttf") format("truetype");
@@ -53,6 +58,11 @@
   font-weight: 500;
 }
 
+.details-slogan {
+  font-family: "Rosehot", serif;
+  font-weight: 600;
+}
+
 @font-face {
   font-family: "PREVALENT SANS PRO - Bold";
   src: url("./fonts/PREVALENTSANSPRO-Bold.ttf") format("truetype");
@@ -69,6 +79,10 @@
 }
 
 .project-subtitle {
+  font-family: "PREVALENT SANS PRO - Bold", serif;
+}
+
+.details-list li span {
   font-family: "PREVALENT SANS PRO - Bold", serif;
 }
 
@@ -126,4 +140,15 @@
 .project-tags {
   font-family: "PREVALENT SANS PRO - Regular", serif;
   font-weight: 100;
+}
+
+.details-list li {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
+}
+
+.footer {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
+  font-style: normal;
 }

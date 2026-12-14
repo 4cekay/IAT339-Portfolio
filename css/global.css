@@ -1,11 +1,24 @@
 body {
   background-color: var(--bg-dark);
+  color: var(--text-white);
 
   margin: 0;
   padding: 0;
 }
 
-/* HEADER */
+.gradient-text {
+  display: inline-block;
+  font-weight: bold;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  background: radial-gradient(var(--text-theme) 15%, var(--main-translucent));
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+/* MAIN HEADER */
 
 #portfolio-header {
   flex-direction: row;
@@ -51,15 +64,24 @@ body {
   align-items: center;
   justify-content: center;
 
+  min-height: 10rem;
+
   width: 100%;
   height: 10rem;
 
-  background: linear-gradient(
-    180deg,
-    var(--bg-dark),
-    var(--main-translucent) 100%
-  );
-  background-color: var(--main-theme);
+  padding-top: 2rem;
+
+  background: linear-gradient(180deg, var(--bg-dark), var(--main-theme) 100%);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+
+  margin-top: 1rem;
+
+  list-style: none;
 }
 
 /* PAGES */
@@ -78,7 +100,6 @@ body {
 
   width: 50%;
 
-  /* margin: 3.5rem 0 3.5rem 0; */
   border-bottom: 0.15rem solid var(--main-lighter-translucent);
 }
 
