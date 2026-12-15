@@ -1,14 +1,173 @@
-/* @font-face {
-  font-family: "Rothenburg Decorative";
-  src: url("./fonts/RothenburgDecorative.woff2") format("woff2");
+@font-face {
+  font-family: "NCL Gasdrifo";
+  src: url("./fonts/NCLGasdrifo-Demo.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
-} */
+}
 
-/* Reference: https://cssgradient.io/blog/css-gradient-text/ */
-
-/* .logotype {
-  font-family: "Rothenburg Decorative", serif;
-  font-weight: 400;
+.page-title {
+  font-family: "NCL Gasdrifo", serif;
+  font-weight: 600;
   font-style: normal;
-} */
+}
+
+.contact-divider {
+  font-family: "NCL Gasdrifo", serif;
+  font-style: normal;
+}
+
+.project-link {
+  font-family: "NCL Gasdrifo", sans-serif;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Rosehot";
+  src: url("./fonts/Rosehot.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.guide-heading {
+  font-family: "Rosehot", serif;
+  font-weight: 600;
+}
+
+.element-title {
+  font-family: "Rosehot", serif;
+  font-weight: 400;
+}
+
+.section-title {
+  font-family: "Rosehot", serif;
+  font-weight: 400;
+}
+
+.project-title {
+  font-family: "Rosehot", serif;
+  font-weight: 400;
+}
+
+.contact-container h2 {
+  font-family: "Rosehot", serif;
+  font-weight: 600;
+}
+
+.list-label {
+  font-family: "Rosehot", serif;
+  font-weight: 500;
+}
+
+.details-slogan {
+  font-family: "Rosehot", serif;
+  font-weight: 600;
+}
+
+.process-title {
+  font-family: "Rosehot", serif;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "PREVALENT SANS PRO - Bold";
+  src: url("./fonts/PREVALENTSANSPRO-Bold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.nav-link {
+  font-family: "PREVALENT SANS PRO - Bold", sans-serif;
+}
+
+.process-link {
+  font-family: "PREVALENT SANS PRO - Bold", sans-serif;
+}
+
+.subheading {
+  font-family: "PREVALENT SANS PRO - Bold", serif;
+}
+
+.project-subtitle {
+  font-family: "PREVALENT SANS PRO - Bold", serif;
+}
+
+.details-list li span {
+  font-family: "PREVALENT SANS PRO - Bold", serif;
+}
+
+@font-face {
+  font-family: "PREVALENT SANS PRO - Medium";
+  src: url("./fonts/PREVALENTSANSPRO-Medium.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.element-subheading {
+  font-family: "PREVALENT SANS PRO - Medium", serif;
+}
+
+.button-text {
+  font-family: "PREVALENT SANS PRO - Medium", sans-serif;
+}
+
+.contact-list li {
+  font-family: "PREVALENT SANS PRO - Medium", sans-serif;
+}
+
+@font-face {
+  font-family: "PREVALENT SANS PRO - Regular";
+  src: url("./fonts/PREVALENTSANSPRO-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.selectors {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 300;
+}
+
+.subtitle {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 300;
+}
+
+.body-text {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 200;
+}
+
+#opening-img {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 200;
+}
+
+.project-course {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 300;
+}
+
+.project-tags {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
+}
+
+.details-list li {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
+}
+
+.process-row {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
+}
+
+.gallery-img {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
+}
+
+.footer {
+  font-family: "PREVALENT SANS PRO - Regular", serif;
+  font-weight: 100;
+  font-style: normal;
+}

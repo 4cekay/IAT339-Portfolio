@@ -1,0 +1,123 @@
+@media (max-width: 900px) {
+  #portfolio-header {
+    flex-direction: column;
+    padding: 0 1rem 1rem;
+  }
+  #portfolio-title {
+    font-size: 2.5rem;
+  }
+  #portfolio-nav .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .nav-link {
+    padding: 0.5rem 0.75rem;
+    font-size: 1.2rem;
+  }
+
+  .main-content {
+    padding: 1rem;
+    gap: 2.5rem;
+  }
+
+  .docs-section {
+    flex-direction: column;
+  }
+  .img-container {
+    flex: none;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem;
+  }
+  .details-content {
+    flex: none;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem;
+  }
+  .details-list {
+    max-width: 100%;
+  }
+
+  .content-row {
+    flex-direction: column;
+    width: 100%;
+    gap: 1.5rem;
+  }
+  .nav-process {
+    position: static;
+    flex: none;
+    align-self: stretch;
+    margin-right: 0;
+    max-width: 100%;
+  }
+  .process-link-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 2rem;
+    margin: 0;
+    padding: 1rem;
+  }
+  .content-container {
+    flex: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 2rem;
+  }
+  .process-section {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1rem;
+  }
+  .process-title {
+    font-size: 1.4rem;
+  }
+  .process-row {
+    flex-direction: column;
+    font-size: 1.1rem;
+  }
+  .row-imgs {
+    flex: none;
+    margin-top: 1rem;
+  }
+  .process-column {
+    flex: none;
+  }
+  .process-text {
+    padding: 1rem 0.5rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer {
+    height: auto;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  #portfolio-title {
+    font-size: 2rem;
+  }
+  .gallery-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gallery-img img {
+    padding: 0.5rem;
+  }
+  .close {
+    font-size: 2rem;
+  }
+  #caption {
+    font-size: 1rem;
+  }
+}

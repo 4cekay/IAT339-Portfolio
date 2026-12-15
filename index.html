@@ -9,8 +9,361 @@
     <link rel="stylesheet" href="./style_guide/css/fonts.css" />
     <link rel="stylesheet" href="./style_guide/css/guide.css" />
     <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/landing.css" />
+    <link rel="stylesheet" href="./css/responsive-landing.css" />
   </head>
   <body>
-    <div class="main-content" id="portfolio-content"></div>
+    <div class="flexbox header" id="portfolio-header">
+      <h1 class="page-title" id="portfolio-title">KC Fedellaga</h1>
+      <nav class="header-nav" id="portfolio-nav">
+        <ul class="flexbox nav-list">
+          <li class="nav-link">
+            <a href="#landing">About Me</a>
+          </li>
+          <li class="nav-link">
+            <a href="#projects">Projects</a>
+          </li>
+
+          <li class="nav-link">
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="flexbox main-content" id="portfolio-content">
+      <section class="flexbox portfolio-section" id="landing">
+        <div class="flexbox toggle-container" id="toggle-intro">
+          <div class="flexbox toggle-layer" id="opening-img">
+            <h1 class="section-title">Welcome to my little world.</h1>
+            <img
+              src="/assets/kacebykace.webp"
+              alt="'Kace by Kace', drawn by myself, portraying myself, for myself."
+            />
+            <p>Let me introduce myself!<br />(Click My Self-Portrait)</p>
+          </div>
+
+          <div class="flexbox toggle-layer" id="bio-text">
+            <h1 class="section-title" id="greeting">Hey there, I'm KC!</h1>
+            <h2 class="subtitle gradient-text">
+              Interactive Media & Game Development
+            </h2>
+            <ul class="flexbox body-text bio-tag-list">
+              <li class="bio-tag gradient-text">Programmer</li>
+              <li class="list-divider gradient-text">|</li>
+              <li class="bio-tag gradient-text">Storyteller</li>
+              <li class="list-divider gradient-text">|</li>
+              <li class="bio-tag gradient-text">Designer</li>
+            </ul>
+
+            <p class="body-text" id="bio-body-1">
+              I'm am a 4th year student at Simon Fraser University, completing
+              my BSc in Interactive Arts & Technology (SIAT) under the following
+              concentrations:
+            </p>
+
+            <ul class="body-text bio-body-list">
+              <li>
+                <p class="gradient-text">
+                  AI & Data Science for Human-Centred Systems
+                </p>
+              </li>
+              <li>
+                <p class="gradient-text">
+                  Design & Development for Web & Mobile
+                </p>
+              </li>
+              <li>
+                <p class="gradient-text">Extended Reality & Game Design</p>
+              </li>
+            </ul>
+
+            <p class="body-text" id="bio-body-2">
+              My time at SFU has allowed me to work on projects ranging from
+              mobile apps, to AI systems, and both video and tabletop games. I
+              am driven by the goal of bridging the gap between artistic and
+              technical aspects, and have acquired a diverse skillset to bring
+              those creative visions to life!
+            </p>
+
+            <div class="professional-icons">
+              <a href="./kc-fedellaga-coop-resume.pdf" download>
+                <i id="dl-resume-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 -960 960 960"
+                    fill="white"
+                  >
+                    <path
+                      d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"
+                    />
+                  </svg>
+                </i>
+                <span class="button-text">Resume</span>
+              </a>
+
+              <a href="#">
+                <i id="linkedin-icon"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="white"
+                    class="bi bi-linkedin"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                    />
+                  </svg>
+                </i>
+                <span class="button-text">LinkedIn</span>
+              </a>
+
+              <a href="mailto:kfa42@sfu.ca">
+                <i>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="24px"
+                    viewBox="0 -960 960 960"
+                    width="24px"
+                    fill="white"
+                  >
+                    <path
+                      d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"
+                    />
+                  </svg>
+                </i>
+                <span class="button-text">Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <section class="flexbox portfolio-section" id="projects">
+        <h1 class="section-title">My Work</h1>
+
+        <div class="flexbox card-container" id="projects-container">
+          <div class="project-container" id="pokescope">
+            <div class="flexbox project-card">
+              <h2 class="project-title">PokéScope</h2>
+              <img
+                class="card-thumbnail"
+                src="/assets/pokescope-homepage-screenshot.webp"
+                alt=""
+              />
+              <div class="card-overlay">
+                <div class="overlay-contents">
+                  <img src="/assets/card-bg.webp" alt="card bg texture" />
+
+                  <div id="pokescope-details">
+                    <div class="title-row">
+                      <h2 class="project-title">PokéScope</h2>
+                      <p class="project-course">
+                        Introduction to Visual Analytics
+                      </p>
+                    </div>
+
+                    <div class="subtitle-row">
+                      <p class="project-subtitle">Interactive Website</p>
+                      <p class="project-subtitle">Spring 2026</p>
+                    </div>
+
+                    <ul class="project-tags">
+                      <li class="tag area">Front-End Development</li>
+                      <li class="tag role">Programmer</li>
+                      <li class="tag role">Web Designer</li>
+                      <li class="tag role">UX Designer</li>
+                    </ul>
+                    <p class="body-text project-desc">
+                      An exploration of the Pokémon franchise through its main
+                      series games, playerbase, and overall growth and longevity
+                      over the past three decades. Targeting both dedicated fans
+                      and general gamers, this website lays out distributions of
+                      starter Pokémon, types, releases by region, popularity,
+                      and more through interactive visuals!
+                    </p>
+                  </div>
+                  <a href="/pages/pokescope.html" class="body-text project-link"
+                    >Visit >>></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-container" id="mirror-mirror">
+            <div class="flexbox project-card">
+              <h2 class="project-title">Mirror Mirror</h2>
+              <img
+                class="card-thumbnail"
+                src="/assets/mirrormirror_title.webp"
+                alt=""
+              />
+              <div class="card-overlay">
+                <div class="overlay-contents">
+                  <img src="/assets/card-bg.webp" alt="card bg texture" />
+
+                  <div id="mirror-details">
+                    <div class="title-row">
+                      <h2 class="project-title">Mirror Mirror</h2>
+                      <p class="project-course">Narrative & New Media</p>
+                    </div>
+
+                    <div class="subtitle-row">
+                      <p class="project-subtitle">Visual Novel</p>
+                      <p class="project-subtitle">Fall 2026</p>
+                    </div>
+
+                    <ul class="project-tags">
+                      <li class="tag area">Digital Game Development</li>
+                      <li class="tag role">Project Manager</li>
+                      <li class="tag role">Programmer</li>
+                      <li class="tag role">Narrative Designer & Writer</li>
+                    </ul>
+                    <p class="body-text project-desc">
+                      A visual novel game built and developed on the Ren'Py
+                      engine. Experience the story of a gloomy, insecure young
+                      adult stuck in an endless cycle of grief and growing pains
+                      as she finds herself presented with a chance to escape to
+                      a bizarre new world full of familiar faces. In a branching
+                      narrative featuring 4 distinct endings, follow along to
+                      determine the heroine's interactions and ultimately, the
+                      fate of her reality.
+                    </p>
+                  </div>
+                  <a href="/pages/mirror.html" class="body-text project-link"
+                    >Visit >>></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <section class="flexbox portfolio-section" id="contact">
+        <h1 class="section-title">Let's Get Connected!</h1>
+
+        <div class="flexbox contact-container">
+          <div class="contact-content" id="contact-links">
+            <h2>Get in touch with me:</h2>
+            <ul class="contact-list">
+              <li>
+                <span class="list-label">Email:</span>
+
+                <a href="mailto:kfa42@sfu.ca">kfa42@sfu.ca</a>
+              </li>
+              <li>
+                <span class="list-label">LinkedIn:</span>
+
+                <a
+                  href="https://www.linkedin.com/in/kc-fedellaga/"
+                  target="_blank"
+                  class=""
+                  >linkedin.com/in/kc-fedellaga</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <p class="contact-divider">— OR —</p>
+
+          <div class="flexbox contact-form-container">
+            <h2>Leave me a message!</h2>
+
+            <div class="contact-content">
+              <form id="message-form">
+                <div class="form-section">
+                  <label class="list-label" for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="e.g. Simon Fraser"
+                    required
+                  />
+                  <span class="error-message" id="name-error"></span>
+                </div>
+
+                <div class="form-section">
+                  <label class="list-label" for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="e.g. simonfraser@university.com"
+                    required
+                  />
+                  <span class="error-message" id="email-error"></span>
+                </div>
+
+                <div class="form-section">
+                  <label class="list-label" for="phone"
+                    >Phone Number (Optional)</label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="123-456-7890"
+                  />
+                </div>
+
+                <div class="form-section">
+                  <label class="list-label" for="message">Your Message:</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="e.g. Hey KC!
+
+I'm Simon Fraser from SFU, and I'd love to collaborate on a project in the future. 
+
+Please reach out to me via email or phone. 
+
+Cheers!"
+                    rows="5"
+                    required
+                  ></textarea>
+                  <span class="error-message" id="messageError"></span>
+
+                  <button type="submit" class="submit-button">
+                    Send Message
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="flexbox footer">
+      <p>© 2026 KC Fedellaga. All rights reserved.</p>
+      <ul class="footer-links">
+        <li>
+          <a href="/style_guide/index.html">Style Guide</a>
+        </li>
+        <li class="list-divider">|</li>
+        <li>
+          <a href="https://4cekay.github.io/Co-Op-Prep-2026" target="_blank"
+            >Ref: Old Portfolio</a
+          >
+        </li>
+        <li class="list-divider">|</li>
+        <li>
+          <a href="https://github.com/4cekay/IAT339-Portfolio" target="_blank"
+            >GitHub Repository</a
+          >
+        </li>
+      </ul>
+    </footer>
+
+    <script src="/js/main.js"></script>
   </body>
 </html>
