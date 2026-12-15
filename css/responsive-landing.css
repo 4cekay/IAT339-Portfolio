@@ -1,0 +1,178 @@
+@media (max-width: 900px) {
+  #portfolio-header {
+    flex-direction: column;
+    padding: 0 1rem 1rem;
+  }
+  #portfolio-title {
+    font-size: 2.5rem;
+  }
+  #portfolio-nav .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .nav-link {
+    padding: 0.5rem 0.75rem;
+    font-size: 1.2rem;
+  }
+
+  .main-content {
+    padding: 1rem;
+    gap: 2.5rem;
+  }
+  .section-title {
+    padding: 0 0 1.5rem;
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .toggle-container {
+    display: grid;
+    min-width: 0;
+    min-height: 0;
+    width: 100%;
+  }
+  .toggle-layer {
+    position: static;
+    grid-area: 1 / 1;
+    align-self: start;
+    justify-self: center;
+    width: 100%;
+  }
+  #opening-img {
+    width: 100%;
+  }
+  .toggle-container img {
+    width: 80vw;
+    height: 80vw;
+    max-width: 25rem;
+    max-height: 25rem;
+    border-radius: 50%;
+  }
+  .bio-tag-list {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+  }
+  #bio-body-1,
+  #bio-body-2 {
+    max-width: 100%;
+  }
+  .bio-body-list {
+    padding: 0 1rem;
+  }
+  .professional-icons a .button-text {
+    opacity: 1;
+  }
+
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  .project-container {
+    width: 100%;
+    max-width: 40rem;
+  }
+  .project-card {
+    min-width: 0;
+    min-height: 0;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+  }
+  .project-card > .project-title {
+    display: none;
+  }
+  .card-thumbnail {
+    align-self: center;
+    width: 100%;
+  }
+  .card-overlay {
+    position: static;
+    min-width: 0;
+    min-height: 0;
+    width: 100%;
+    height: auto;
+    opacity: 1;
+  }
+  .card-overlay img {
+    display: none;
+  }
+  #pokescope-details,
+  #mirror-details {
+    position: static;
+    padding: 1rem 0.25rem 0;
+  }
+  .title-row,
+  .subtitle-row {
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+  .card-overlay .project-tags {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0;
+  }
+  .card-overlay .project-desc {
+    font-size: 1rem;
+  }
+  .project-link {
+    position: static;
+    display: block;
+    padding: 0.5rem 0.25rem;
+    text-align: right;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .contact-divider {
+    flex: none;
+    font-size: 1.5rem;
+  }
+  #contact-links,
+  .contact-form-container {
+    flex: none;
+    width: 100%;
+  }
+  .contact-list {
+    padding: 0;
+  }
+  .contact-list li {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0 2rem;
+  }
+  .contact-list li a {
+    overflow-wrap: anywhere;
+  }
+  #message-form {
+    padding: 0 1rem;
+  }
+
+  .footer {
+    height: auto;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  #portfolio-title {
+    font-size: 2rem;
+  }
+  .section-title {
+    font-size: 1.6rem;
+  }
+  .contact-list li .list-label {
+    margin-right: 0;
+  }
+}

@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="/style_guide/css/guide.css" />
     <link rel="stylesheet" href="/css/global.css" />
     <link rel="stylesheet" href="/css/projects.css" />
+    <link rel="stylesheet" href="/css/responsive-project.css" />
   </head>
   <body>
     <div class="flexbox header" id="portfolio-header">
@@ -46,13 +47,18 @@
 
         <div class="flexbox details-content">
           <div class="details-heading">
-            <h2 class="details-slogan">Exploring the Pokéworld!</h2>
+            <h2 class="details-slogan gradient-text">
+              Are you willing to leave the world behind?
+            </h2>
             <p class="subtitle">
-              A final project turned love letter to a long-beloved franchise for
-              its 30th Anniversary.
+              The culmination of a monthlong design and development sprint—a
+              painfully ordinary girl's painfully unforgettable memories in a
+              faraway land.
               <br />
-              The Pokémon franchise through a world of data and statistics, from
-              the full chronology of main series games, to fan-favourite picks.
+              A branching visual novel adaptation of an original script written
+              previously for the course. It tells the story of a young adult
+              faced with the opportunity to leave behind her grief in reality to
+              escape into a bizarre, colourful wonderland.
             </p>
           </div>
 
@@ -86,64 +92,108 @@
       <div class="section-divider"></div>
 
       <section class="flexbox docs-section" id="process">
-        <div class="content-row flexbox">
+        <div class="process-row flexbox">
           <nav class="nav-process">
             <ul class="process-link-list">
               <li><a class="process-link" href="#brief">Project Brief</a></li>
               <li>
-                <a class="process-link" href="#early-designs">Early Designs</a>
+                <a class="process-link" href="#wk1-2">Weeks 1-2</a>
               </li>
               <li>
-                <a class="process-link" href="#interactivity">Interactivity</a>
+                <a class="process-link" href="#wk3-4">Weeks 3-4</a>
               </li>
             </ul>
           </nav>
 
           <div class="content-container flexbox">
             <div class="process-section" id="brief">
-              <h1 class="process-title">Project Brief</h1>
+              <h2 class="process-title">Project Brief</h2>
               <p class="process-text">
-                Developed for a visual analytics course with a team of three,
-                <i>Pokéscope</i> is an interactive data exploration website
-                where I served as lead developer and UX designer. I was
-                specifically responsible for the website’s interactive
-                components: a quiz-like overview results hub generator with
-                pathways to deeper content, and an interactive chronological
-                world map.
-              </p>
-
-              <p class="process-text">
-                The “Trainer’s Quiz” serves as a short personalized gateway into
-                the site’s deeper content. Users are invited to share their
-                favourites of three categories—franchise generation, Pokémon
-                type, and starter Pokémon—which are then displayed on a results
-                overview with pathways to category comparisons within a data
-                visualizations hub, as well as the world map.
+                Built during a four-week sprint with a four-person team, Mirror
+                Mirror is a short visual novel in Ren’Py where I served as
+                project manager, sole programmer, and lead writer. Pitching a
+                game meant aligning four distinct skillsets around a shared
+                vision while balancing narrative craft with technical
+                execution—a dynamic that treated code and creative storytelling
+                as equal halves comprising interactive media that can shape a
+                cohesive, memorable player experience.
               </p>
             </div>
 
-            <div class="process-section" id="early-designs">
-              <h1 class="process-title">Early Designs</h1>
-              <p class="process-text">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor
-                in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-                nulla pariatur.
-              </p>
+            <div class="process-section" id="wk1-2">
+              <h2 class="process-title">Weeks 1-2</h2>
+
+              <div class="flexbox process-row">
+                <div class="row-imgs">
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/mirror-gallery/narrative-paths.png"
+                    alt="Process Document: Narrative structure mapping and sample dialogue"
+                  />
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/mirror-gallery/renpy-tests.png"
+                    alt="Process Document: Early Ren'Py engine testing with assets (art by group member, Jenny Nguyen)"
+                  />
+                </div>
+
+                <div class="flexbox process-column">
+                  <p class="process-text">
+                    To keep a fast-moving sprint organized without friction, I
+                    set up a structured Discord server with dedicated channels
+                    for documentation, updates, and shared file directories.
+                  </p>
+
+                  <p class="process-text">
+                    In Week 1, the team brainstormed concepts together while I
+                    mapped out branching narrative paths and ending symbolisms
+                    to give the team a clear creative foundation.
+                  </p>
+
+                  <p class="process-text">
+                    In Week 2, we shifted to technical risk-reduction as I
+                    tested Ren’Py from scratch for the first time. Prototyping
+                    core engine behavior early helped me verify what our
+                    timeline and tools could support before full asset
+                    production ramped up.
+                  </p>
+                </div>
+              </div>
             </div>
 
-            <div class="process-section" id="interactivity">
-              <h1 class="process-title">Implementing Interactivity</h1>
-              <p class="process-text">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor
-                in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-                nulla pariatur.
-              </p>
+            <div class="process-section" id="wk3-4">
+              <h2 class="process-title">Weeks 3-4</h2>
+
+              <div class="flexbox process-row">
+                <div class="row-imgs">
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/mirror-gallery/draft-choices.png"
+                    alt="In-game screenshot during the draft script phase (wk.3)"
+                  />
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/mirror-gallery/final-ui.png"
+                    alt="In-game screenshot from a work-in-progress version containing the final UI elements (wk.4)"
+                  />
+                </div>
+
+                <div class="process-column">
+                  <p class="process-text">
+                    In Week 3, I drafted a barebones script and integrated
+                    completed artwork assets from our artist. Getting a playable
+                    structure running early let me iterate on pacing and
+                    branching logic before polishing the final presentation.
+                  </p>
+                  <p class="process-text">
+                    In Week 4, I layered in sound effects from our audio
+                    designer and custom UI elements from our graphic designer.
+                    Refining timing, layout hierarchy, and state transitions
+                    ensured every audio cue and visual frame reinforced the
+                    story’s mood rather than cluttering it.
+                  </p>
+                </div>
+              </div>
             </div>
 
             <div class="divider-line"></div>
@@ -158,87 +208,92 @@
           <div class="gallery-img">
             <img
               class="zoom"
-              src="/assets/pokescope-homepage-screenshot.webp"
-              alt="PokéScope homepage"
+              src="/assets/mirror-gallery/title-screen.webp"
+              alt="Mirror Mirror title screen"
               role="button"
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Title Screen:
+              <br />
+              Animated title screen (WEBM) with atmospheric music; screenshot
+              from PC build; web build menu does NOT have the "quit" option.
             </p>
           </div>
           <div class="gallery-img">
             <img
               class="zoom"
-              src="/assets/pokescope-gallery/pokescope-intro.webp"
-              alt="PokéScope introduction screen"
+              src="/assets/mirror-gallery/load-save.webp"
+              alt="Mirror Mirror load save screen"
               role="button"
               tabindex="0"
             />
 
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Load Save Screen:
+              <br />
+              Load saves menu page, with the popup that apperas when clicking to
+              open a playthrough.
             </p>
           </div>
 
           <div class="gallery-img">
             <img
               class="zoom"
-              src="/assets/pokescope-gallery/pokescope-quiz-options.webp"
-              alt="PokéScope quiz options"
+              src="/assets/mirror-gallery/history-screen.webp"
+              alt="Mirror Mirror history screen"
               role="button"
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              History Screen:
+              <br />
+              Script history menu page, containing a scrollable log of the
+              visual novel's text as the player progresses.
             </p>
           </div>
           <div class="gallery-img">
             <img
               class="zoom"
-              src="/assets/pokescope-gallery/pokescope-quiz-result.webp"
-              alt="PokéScope quiz results"
+              src="/assets/mirror-gallery/menu-overlay.webp"
+              alt="Mirror Mirror settings"
               role="button"
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Settings Screen:
+              <br />
+              Game settings page, with menu overlay to swap between in-game menu
+              screens.
             </p>
           </div>
           <div class="gallery-img">
             <img
               class="zoom"
-              src="/assets/pokescope-gallery/pokescope-map.webp"
-              alt="PokéScope world map"
+              src="/assets/mirror-gallery/choice-menu.webp"
+              alt="Mirror Mirror in-game choice screen"
               role="button"
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              In-Game Choices:
+              <br />
+              An in-game screenshot; features a 3-option dialogue option menu.
             </p>
           </div>
           <div class="gallery-img">
             <img
               class="zoom"
-              src="/assets/pokescope-gallery/pokescope-map-details.webp"
-              alt="PokéScope map details"
+              src="/assets/mirror-gallery/ending-screen.webp"
+              alt="Mirror Mirror ending screen"
               role="button"
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Ending Screen:
+              <br />
+              Mirror Mirror's "The End" screen, showed after each route's ending
+              before the credits roll.
             </p>
           </div>
         </div>

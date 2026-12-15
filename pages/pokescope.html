@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="/style_guide/css/guide.css" />
     <link rel="stylesheet" href="/css/global.css" />
     <link rel="stylesheet" href="/css/projects.css" />
+    <link rel="stylesheet" href="/css/responsive-project.css" />
   </head>
   <body>
     <div class="flexbox header" id="portfolio-header">
@@ -40,7 +41,7 @@
           <img
             src="/assets/pokescope-homepage-screenshot.webp"
             alt=""
-            class="details-img"
+            class="details-img zoom"
           />
         </div>
 
@@ -67,7 +68,7 @@
               <span>Deliverables:</span>Interactive Website (Published + GitHub
               Repo)
             </li>
-            <li><span>Tools:</span>HTML, CSS, Javascript</li>
+            <li><span>Tools:</span>HTML, CSS, Javascript (D3.js)</li>
             <li><span>Roles:</span>Programmer, Web Designer, UX Designer</li>
             <li><span>Group Members:</span>Victoria Lee, Danika Lescano</li>
           </ul>
@@ -102,51 +103,100 @@
               <h2 class="process-title">Project Brief</h2>
               <p class="process-text">
                 Developed for a visual analytics course with a team of three,
-                <i>Pokéscope</i> is an interactive data exploration website
-                where I served as lead developer and UX designer. I was
-                specifically responsible for the website’s interactive
-                components: a quiz-like overview results hub generator with
-                pathways to deeper content, and an interactive chronological
-                world map.
-              </p>
-
-              <p class="process-text">
-                The “Trainer’s Quiz” serves as a short personalized gateway into
-                the site’s deeper content. Users are invited to share their
-                favourites of three categories—franchise generation, Pokémon
-                type, and starter Pokémon—which are then displayed on a results
-                overview with pathways to category comparisons within a data
-                visualizations hub, as well as the world map.
+                Pokéscope is an interactive data exploration website where I
+                served as lead developer and UX designer. I was specifically
+                responsible for the website’s interactive components: a
+                quiz-like content overview generator and an interactive world
+                map, as well as the website’s general navigation structure.
               </p>
             </div>
 
             <div class="process-section" id="quiz">
               <h2 class="process-title">Trainer's Quiz</h2>
 
-              <div class="process-row">
-                <div class="flexbox row-imgs"></div>
-                <p class="process-text">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum
-                  dolore eu fugiat nulla pariatur.
-                </p>
+              <div class="flexbox process-row">
+                <div class="row-imgs">
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/pokescope-gallery/quiz_mockup_1.webp"
+                    alt="Figma mockup screenshot of the PokeScope quiz (pt.1)"
+                  />
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/pokescope-gallery/quiz_mockup_2.webp"
+                    alt="Figma mockup screenshot of the PokeScope quiz (pt.2)"
+                  />
+                </div>
+
+                <div class="flexbox process-column">
+                  <p class="process-text">
+                    The “Trainer’s Quiz” serves as a short personalized gateway
+                    into the site’s deeper content. Users are invited to share
+                    their favourites of three categories—franchise generation,
+                    Pokémon type, and starter Pokémon—which are then displayed
+                    on a results overview with pathways to category comparisons
+                    within a data visualizations hub, as well as the world map.
+                  </p>
+
+                  <p class="process-text">
+                    As lead developer and UX designer, this feature’s driving
+                    goal was to give users a natural entry point to a world of
+                    data—hopefully making it more engaging, and less
+                    overwhelming. This flow was mapped out to reflect those
+                    principles.
+                  </p>
+
+                  <p class="process-text">
+                    Building most of the JavaScript in my first semester
+                    learning the language meant iterating on how user selections
+                    passed into the results summary and linked cleanly to each
+                    category breakdown.
+                  </p>
+                </div>
               </div>
             </div>
 
             <div class="process-section" id="map">
               <h2 class="process-title">World Map</h2>
-              <div class="flexbox row-imgs"></div>
-              <p class="process-text">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor
-                in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-                nulla pariatur.
-              </p>
+
+              <div class="flexbox process-row">
+                <div class="row-imgs">
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/pokescope-gallery/map_mockup_1.webp"
+                    alt="Figma mockup screenshot of the PokeScope world map (pt.1)"
+                  />
+                  <img
+                    class="gallery-img zoom"
+                    src="/assets/pokescope-gallery/map_mockup_2.webp"
+                    alt="Figma mockup screenshot of the PokeScope world map (pt.2)"
+                  />
+                </div>
+
+                <div class="process-column">
+                  <p class="process-text">
+                    The “PokéMap” is an interactive map of the Pokémon game
+                    world where users can explore by region or generation
+                    chronology, triggering popup layouts with game titles,
+                    facts, and statistics. It was designed with both analytical
+                    clarity and playful discovery in mind, aiming to be easy to
+                    explore regardless of whether the franchise is instinctively
+                    perceived in time or space order.
+                  </p>
+                  <p class="process-text">
+                    Due to the lack of an official complete world map, I
+                    gathered themed icons and bar elements and contacted an
+                    online creator for permission to use their world map asset.
+                    Coding the interactions in JavaScript meant lots of
+                    iterating on D3.js and SVG layers so zoom, pan, and region
+                    or generation popups stayed responsive and readable across
+                    scale shifts. Additionally, with the amount of data
+                    available per generation, facts within each popup were left
+                    expandable to reduce cognitive overload and allow users to
+                    digest information at their own pace.
+                  </p>
+                </div>
+              </div>
             </div>
 
             <div class="divider-line"></div>
@@ -167,9 +217,8 @@
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Landing Page: <br />
+              A clickable speech-like animation welcoming the user.
             </p>
           </div>
           <div class="gallery-img">
@@ -182,9 +231,9 @@
             />
 
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Animated Intro: <br />
+              A timed text animation featuring Meowth, the only talking Pokémon,
+              introducing the project and its goals.
             </p>
           </div>
 
@@ -197,9 +246,10 @@
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Trainer's Quiz Question Page: <br />The third and final "quiz"
+              question, asking for the user's favourite starter Pokémon with all
+              members of each starting trio across 9 generations presented as
+              options.
             </p>
           </div>
           <div class="gallery-img">
@@ -211,9 +261,10 @@
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Trainer Profile: <br />
+              Overview dashboard of trainer's quiz results; each section
+              displays visuals corresponding to player choices, alongside links
+              to deeper content expanding on that area of franchise data.
             </p>
           </div>
           <div class="gallery-img">
@@ -225,9 +276,12 @@
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              PokéMap World View: <br />
+              The interactive map, zoomed out; shows the entire world map with
+              clickable and hoverable markers indicating each region (with names
+              and area outlines) and a timeline tab. Clicking on either a map
+              region or a generation in the timeline triggers the corresponding
+              popup.
             </p>
           </div>
           <div class="gallery-img">
@@ -239,9 +293,10 @@
               tabindex="0"
             />
             <p class="img-desc">
-              PokéScope's landing page; Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              PokéMap Popup View: <br />
+              The interactive map, zoomed in to a specific region: shows a
+              darkened world map, zoomed in to the selected region behind a
+              popup containing releases and other facts (with content links).
             </p>
           </div>
         </div>

@@ -83,6 +83,15 @@ body {
 
   list-style: none;
 }
+.footer-links li a,
+.footer-links li a:visited {
+  transition: color 0.1s ease-in;
+  color: var(--text-theme-lighter);
+}
+
+.footer-links li a:hover {
+  color: var(--text-theme);
+}
 
 /* PAGES */
 

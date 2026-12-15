@@ -104,14 +104,13 @@
 
 .process-link {
   color: var(--text-theme);
-  text-decoration: underline;
+  text-decoration: none;
+
+  transition: color 0.15s ease-in-out;
 }
-
-.content-row {
-  flex-direction: row;
-  gap: 1rem;
-
-  padding: 0 5rem;
+.process-link:hover {
+  color: var(--text-theme-light);
+  text-decoration: underline;
 }
 
 .content-container {
@@ -133,8 +132,8 @@
 
   max-width: fit-content;
 
-  background: rgba(0, 0, 0, 0.272);
-  border: 0.25rem solid var(--dark-black);
+  background: hsla(338, 100%, 23%, 0.155);
+  border: 0.5rem ridge var(--text-white);
   border-radius: 1.5rem;
 }
 
@@ -151,22 +150,75 @@
 }
 
 .process-section {
-  flex-wrap: wrap;
+  flex-direction: row;
 
   padding: 2rem;
-  background: rgba(0, 0, 0, 0.397);
+
   border: 0.25rem solid var(--bg-dark);
   border-radius: 1.5rem;
 }
 
 .process-title {
-  color: var(--text-white);
+  display: block;
+  margin-bottom: 1rem;
+
+  width: fit-content;
+
+  padding-right: 1.5rem;
+
+  color: var(--text-theme);
+  font-size: 1.757rem;
+  font-weight: bolder;
+
+  border-bottom: 0.15rem double var(--main-theme);
 }
 
 .process-text {
   padding: 2rem;
   color: var(--text-theme-light);
 }
+
+.process-row {
+  flex-direction: row;
+
+  font-size: 1.25rem;
+}
+
+.row-imgs {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 1rem;
+
+  width: 100%;
+
+  margin-top: 2rem;
+}
+
+.row-imgs img {
+  width: 100%;
+
+  cursor: zoom-in;
+
+  border: 0.2rem ridge var(--text-theme-light);
+  border-radius: 1.5rem;
+
+  transition: border-color 0.1s ease-in-out;
+}
+
+.row-imgs img:hover,
+.row-imgs img:focus {
+  border-color: var(--text-theme);
+}
+
+.process-column {
+  flex: 2;
+  flex-direction: column;
+
+  width: 100%;
+}
+
+/* GALLERY SECTION */
 
 .gallery-grid {
   display: grid;
@@ -177,6 +229,8 @@
 
 .gallery-img {
   min-width: 0;
+
+  text-align: center;
 }
 
 .gallery-img img {
@@ -186,6 +240,16 @@
   aspect-ratio: 16 / 9;
   object-fit: cover;
   cursor: zoom-in;
+
+  border: 0.2rem ridge var(--text-theme-light);
+  border-radius: 1.5rem;
+
+  transition: border-color 0.1s ease-in-out;
+}
+
+.gallery-img img:hover,
+.gallery-img img:focus {
+  border-color: var(--text-theme);
 }
 
 .gallery-img img:focus-visible {
@@ -197,6 +261,8 @@
   margin: 0.5rem 1rem 0;
   color: var(--text-theme-light);
 }
+
+/* GALLERY ZOOM MODAL */
 
 .modal {
   display: none;

@@ -1,0 +1,83 @@
+@media (max-width: 900px) {
+  #guide-title {
+    font-size: 2.5rem;
+  }
+  #guide-subtitle {
+    box-sizing: border-box;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0 0.5rem 1rem;
+  }
+  .nav-link {
+    padding: 0.75rem 1rem;
+    font-size: 1.1rem;
+  }
+
+  #guide-content {
+    gap: 2rem;
+    margin-top: 1rem;
+    padding: 1rem 0;
+  }
+  .guide-section {
+    box-sizing: border-box;
+    padding: 1rem;
+  }
+  .element-container {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .element-row {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .selector-container,
+  .code-container,
+  .rendered-container {
+    flex: none;
+    box-sizing: border-box;
+    min-width: 0;
+    padding-left: 1rem;
+  }
+
+  pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  #sample-page-title {
+    font-size: 2.5rem;
+  }
+  #sample-nav-bar {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .nav-process {
+    position: static;
+    margin-right: 0;
+    max-width: 100%;
+  }
+  .process-link-list {
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #guide-title {
+    font-size: 2rem;
+  }
+  #sample-page-title {
+    font-size: 2rem;
+  }
+  .nav-link {
+    font-size: 1rem;
+  }
+}

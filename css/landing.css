@@ -220,13 +220,15 @@
   background: radial-gradient(var(--text-theme) 15%, var(--main-translucent));
 
   border: 2px ridge var(--text-theme-light);
-  border-radius: 1.5rem;
+  border-radius: 1.75rem;
+  border-top-left-radius: 0;
 
   padding: 0.5rem;
 }
 
 .project-title {
   margin-top: 0.25rem;
+  text-decoration: underline;
 }
 
 .card-thumbnail {
@@ -261,6 +263,10 @@
   opacity: 1;
 }
 
+.card-overlay .project-title {
+  text-decoration: none;
+}
+
 .card-overlay img {
   width: 100%;
   height: 100%;
@@ -269,6 +275,7 @@
 
   border: 0.5rem ridge var(--text-white);
   border-radius: 1.5rem;
+  border-top-left-radius: 0;
 }
 
 .overlay-contents {

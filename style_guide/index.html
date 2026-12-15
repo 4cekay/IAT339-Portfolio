@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="./css/flexbox.css" />
     <link rel="stylesheet" href="./css/fonts.css" />
     <link rel="stylesheet" href="./css/guide.css" />
+    <link rel="stylesheet" href="/css/projects.css" />
+    <link rel="stylesheet" href="./css/responsive-guide.css" />
 
     <!-- LinkedIn Icon -->
     <link
@@ -240,28 +242,6 @@
             </div>
           </div>
         </div>
-
-        <div class="flexbox element-container">
-          <h2 class="element-title">Video Embed</h2>
-
-          <div class="flexbox element-row">
-            <div class="flexbox selector-container">
-              <h3 class="element-subheading">CSS Selector</h3>
-
-              <ul class="selectors">
-                <li>.video-embed</li>
-              </ul>
-            </div>
-
-            <div class="flexbox code-container">
-              <h3 class="element-subheading">Sample Code</h3>
-            </div>
-
-            <div class="flexbox rendered-container">
-              <h3 class="element-subheading">Rendered Element</h3>
-            </div>
-          </div>
-        </div>
       </section>
 
       <section class="flexbox guide-section" id="combined-elements">
@@ -276,15 +256,27 @@
               <ul class="selectors">
                 <li>.nav-bar</li>
                 <li>.nav-list</li>
+                <li>.nav-link</li>
+                <li>.nav link a</li>
               </ul>
             </div>
 
             <div class="flexbox code-container">
               <h3 class="element-subheading">Sample Code</h3>
 
-              <pre><code>&lt;li class="nav-link"&gt;
-  &lt;a href="#section-name"&gt; Section Name &lt;/a&gt;
-&lt;li&gt;
+              <pre><code>&lt;nav class="header-nav" id="nav-bar"&gt;
+  &lt;ul class="nav-list"&gt;
+    &lt;li class="nav-link"&gt;
+      &lt;a href="#combined-elements"&gt;About Me&lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li class="nav-link"&gt;
+      &lt;a href="#combined-elements"&gt;Projects&lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li class="nav-link"&gt;
+      &lt;a href="#combined-elements"&gt;Contact&lt;/a&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
 </code></pre>
             </div>
 
@@ -309,30 +301,50 @@
         </div>
 
         <div class="element-container">
-          <h2 class="element-title">Navigation Bar</h2>
+          <h2 class="element-title">Side Navigation Bar</h2>
           <div class="flexbox element-row">
             <div class="flexbox selector-container">
               <h3 class="element-subheading">CSS Selector</h3>
 
               <ul class="selectors">
-                <li>.nav-link</li>
-                <li>.nav link a</li>
+                <li>.side-nav</li>
+                <li>.side-nav-link-list</li>
+                <li>.side-nav-link</li>
+                <li>.side-nav-link a</li>
               </ul>
             </div>
 
             <div class="flexbox code-container">
               <h3 class="element-subheading">Sample Code</h3>
 
-              <pre><code>&lt;li class="nav-link"&gt;
-  &lt;a href="#section-name"&gt; Section Name &lt;/a&gt;
-&lt;li&gt;
+              <pre><code>&lt;nav class="side-nav"&gt;
+  &lt;ul class="side-nav-link-list"&gt;
+    &lt;li&gt;&lt;a class="side-nav-link" href="#brief"&gt;Project Brief&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a class="side-nav-link" href="#wk1-2"&gt;Weeks 1-2&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a class="side-nav-link" href="#wk3-4"&gt;Weeks 3-4&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
 </code></pre>
             </div>
 
             <div class="flexbox rendered-container">
               <h3 class="element-subheading">Rendered Element</h3>
 
-              <p class="nav-link" id="sample-nav-link">Section Name</p>
+              <nav class="nav-process">
+                <ul class="process-link-list">
+                  <li>
+                    <a class="process-link" href="#brief">Project Brief</a>
+                  </li>
+
+                  <li>
+                    <a class="process-link" href="#wk1-2">Weeks 1-2</a>
+                  </li>
+
+                  <li>
+                    <a class="process-link" href="#wk3-4">Weeks 3-4</a>
+                  </li>
+                </ul>
+              </nav>
             </div>
           </div>
         </div>
